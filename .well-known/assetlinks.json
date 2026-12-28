@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.craig.rubberjumpfinal",
+    "sha256_cert_fingerprints": ["19:0C:13:21:99:0F:FF:BF:21:28:32:82:1F:05:3F:2A:73:02:04:3C:EF:AF:84:45:85:0B:8A:DA:6C:25:7E:D8"]
+  }
+}]
